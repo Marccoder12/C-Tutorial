@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "Run C# Project",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Project",
+            "program": "${workspaceFolder}/bin/Debug/net9.0/C#Tutorial.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": false,
+            "console": "externalTerminal"
+        }
+
+    ]
+}
